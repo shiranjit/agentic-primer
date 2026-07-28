@@ -6,6 +6,23 @@
 
 This repository is a primer. It tells the story of how I built Curoo — an iPhone-first management app for auto repair shops — in roughly 65 hours over a week and a half, using Claude's developer agents, with not one line of code written by my hand. It is live today, in beta, running in a real garage. The `skills/` folder contains working, generic versions of the skills that made it possible. Take them, adapt them, and build your own.
 
+## Contents
+
+| Chapter | What it covers |
+|---|---|
+| [Prologue: Six Months of "AI Can't Code (For Me)"](#prologue-six-months-of-ai-cant-code-for-me) | The skeptic's road to the experiment |
+| [The Context](#the-context-what-was-actually-being-built) | What was actually being built, and why it's hard |
+| [Synopsis](#synopsis-65-hours-from-blank-screen-to-a-live-shop) | The whole story in one page — start here if short on time |
+| [The Autonomy Ladder](#the-autonomy-ladder-growing-into-agentic-development) | Five rungs from tool user to autonomous process |
+| [The Agent Setup](#the-agent-setup) | CLAUDE.md, the pipeline, Gitflow, and automated gates |
+| [The Demo, the Customer, and the Second Machine](#the-demo-the-customer-and-the-second-machine) | The backend, the handoff protocol, Slack, and maturing agents |
+| [The Methodology](#the-methodology-thirty-years-in-the-making) | Thirty years of method, translated to agents — and token economics |
+| [Production](#production-where-the-experiment-meets-the-real-world) | Two clouds, the diff I photographed, and the App Store |
+| [Where the Time Actually Went](#where-the-time-actually-went) | The honest accounting of 65 hours |
+| [Enterprise Guardrails](#what-this-taught-me-about-enterprise-guardrails) | The eight-item checklist for governing agentic development |
+| [Start Here](#start-here-replicating-this-setup) | Replicating this setup, step by step |
+| [Repository Layout](#repository-layout) | What's in this repo and how to use the skills |
+
 ---
 
 ## Prologue: Six Months of "AI Can't Code (For Me)"
